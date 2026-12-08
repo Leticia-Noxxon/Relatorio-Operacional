@@ -1,84 +1,84 @@
 {
   "period": {
     "start": "2026-09-05",
-    "end": "2026-12-07",
-    "label": "05/09 a 07/12/2026"
+    "end": "2026-12-08",
+    "label": "05/09 a 08/12/2026"
   },
   "kpis": {
-    "maintenances": 1973,
-    "reincidences": 523,
-    "prefixes": 1450,
+    "maintenances": 2006,
+    "reincidences": 539,
+    "prefixes": 1467,
     "garages": 14,
     "cameras_removed": 30
   },
   "problem_buckets": [
     [
       "Cartão de Memória",
-      795
+      798
     ],
     [
       "Câmera",
-      861
+      869
     ],
     [
       "Cabeamento",
-      313
+      315
     ],
     [
       "Switch",
-      212
+      217
     ]
   ],
   "action_buckets": [
     [
       "Cartão de Memória",
-      803
+      806
     ],
     [
       "Câmera",
-      1015
+      1028
     ],
     [
       "Cabeamento",
-      348
+      351
     ],
     [
       "Switch",
-      218
+      223
     ]
   ],
   "top_problems": [
     [
       "Sem gravação de imagens",
-      1974
+      1990
     ],
     [
       "Configuração incorreta da câmera",
-      1218
+      1229
     ],
     [
       "Câmera mal reposicionada",
-      607
+      616
     ],
     [
       "Switch apresentando falha",
-      487
+      495
     ],
     [
       "Câmera inoperante / sem imagem",
-      480
+      482
     ],
     [
       "Cabeamento rompido/danificado",
-      340
+      352
     ],
     [
       "Câmera travada",
-      292
+      293
     ],
     [
       "RJ45 crimpado incorretamente",
-      215
+      217
     ],
     [
       "Câmera sem cartão de memória",
@@ -90,7 +90,7 @@
     ],
     [
       "Conexões do switch incorretas",
-      110
+      114
     ],
     [
       "Fusível queimado",
@@ -100,15 +100,15 @@
   "top_actions": [
     [
       "Formatação do cartão de memória",
-      2118
+      2134
     ],
     [
       "Ajuste da configuração padrão da câmera",
-      2083
+      2120
     ],
     [
       "Inserção ou substituição do cartão de memória",
-      739
+      755
     ],
     [
       "Reposicionamento adequado da câmera",
@@ -116,15 +116,15 @@
     ],
     [
       "Reinicialização da câmera (Reset)",
-      468
+      469
     ],
     [
       "Substituição do switch",
-      449
+      459
     ],
     [
       "Substituição da câmera defeituosa",
-      413
+      432
     ],
     [
       "Crimpagem correta do conector RJ45",
@@ -132,15 +132,15 @@
     ],
     [
       "Reparo do cabeamento",
-      237
+      238
     ],
     [
       "Ativação da Câmera (Câmera desconectada)",
-      209
+      212
     ],
     [
       "Substituição do cabeamento",
-      172
+      180
     ],
     [
       "Correção na conexão dos cabos",
@@ -150,17 +150,17 @@
   "garages": [
     {
       "name": "A2 Transportes",
-      "maints": 89,
+      "maints": 92,
       "reinc": 5,
-      "prefixes": 84,
+      "prefixes": 87,
       "top_problems": [
         [
           "Configuração incorreta da câmera",
-          98
+          100
         ],
         [
           "Câmera travada",
-          95
+          96
         ],
         [
           "Câmera mal reposicionada",
@@ -202,11 +202,11 @@
       "top_actions": [
         [
           "Ajuste da configuração padrão da câmera",
-          105
+          107
         ],
         [
           "Reinicialização da câmera (Reset)",
-          84
+          85
         ],
         [
           "Formatação do cartão de memória",
@@ -470,9 +470,9 @@
     },
     {
       "name": "Via Sudeste Cursino",
-      "maints": 78,
-      "reinc": 6,
-      "prefixes": 72,
+      "maints": 81,
+      "reinc": 7,
+      "prefixes": 74,
       "top_problems": [
         [
           "Sem gravação de imagens",
@@ -556,9 +556,9 @@
     },
     {
       "name": "Via Sudeste Sapopemba",
-      "maints": 239,
-      "reinc": 41,
-      "prefixes": 198,
+      "maints": 243,
+      "reinc": 44,
+      "prefixes": 199,
       "top_problems": [
         [
           "Sem gravação de imagens",
@@ -570,7 +570,7 @@
         ],
         [
           "Cabeamento rompido/danificado",
-          70
+          76
         ],
         [
           "Câmera sem cartão de memória",
@@ -589,12 +589,12 @@
           33
         ],
         [
-          "Switch apresentando falha",
-          14
+          "Câmera desligada manualmente",
+          18
         ],
         [
-          "Câmera desligada manualmente",
-          12
+          "Switch apresentando falha",
+          14
         ],
         [
           "Câmera com sinal de vandalismo",
@@ -612,7 +612,7 @@
       "top_actions": [
         [
           "Ajuste da configuração padrão da câmera",
-          452
+          473
         ],
         [
           "Formatação do cartão de memória",
@@ -662,13 +662,13 @@
     },
     {
       "name": "Viação Grajaú",
-      "maints": 233,
+      "maints": 239,
       "reinc": 50,
-      "prefixes": 183,
+      "prefixes": 189,
       "top_problems": [
         [
           "Switch apresentando falha",
-          135
+          136
         ],
         [
           "Câmera mal reposicionada",
@@ -676,19 +676,19 @@
         ],
         [
           "Sem gravação de imagens",
-          101
+          104
         ],
         [
           "Cabeamento rompido/danificado",
           80
         ],
         [
-          "Câmera travada",
-          64
+          "Câmera inoperante / sem imagem",
+          65
         ],
         [
-          "Câmera inoperante / sem imagem",
-          63
+          "Câmera travada",
+          64
         ],
         [
           "RJ45 crimpado incorretamente",
@@ -704,21 +704,21 @@
         ],
         [
           "Switch não fixado corretamente",
-          25
+          26
+        ],
+        [
+          "Conexões do switch incorretas",
+          20
         ],
         [
           "Câmera removida por terceiros",
           20
-        ],
-        [
-          "Conexões do switch incorretas",
-          19
         ]
       ],
       "top_actions": [
         [
           "Formatação do cartão de memória",
-          133
+          136
         ],
         [
           "Reposicionamento adequado da câmera",
@@ -726,19 +726,19 @@
         ],
         [
           "Substituição do switch",
-          118
+          120
         ],
         [
           "Substituição da câmera defeituosa",
-          113
+          119
+        ],
+        [
+          "Substituição do cabeamento",
+          81
         ],
         [
           "Reinicialização da câmera (Reset)",
           79
-        ],
-        [
-          "Substituição do cabeamento",
-          78
         ],
         [
           "Ajuste da configuração padrão da câmera",
@@ -746,7 +746,7 @@
         ],
         [
           "Inserção ou substituição do cartão de memória",
-          62
+          65
         ],
         [
           "Reparo do cabeamento",
@@ -758,7 +758,7 @@
         ],
         [
           "Fixação adequada do switch",
-          36
+          37
         ],
         [
           "Correção da falha no switch",
@@ -768,25 +768,25 @@
     },
     {
       "name": "Viação Metrópole AE Carvalho",
-      "maints": 158,
-      "reinc": 63,
-      "prefixes": 95,
+      "maints": 162,
+      "reinc": 65,
+      "prefixes": 97,
       "top_problems": [
         [
           "Sem gravação de imagens",
-          250
+          258
         ],
         [
           "Câmera mal reposicionada",
-          85
+          94
         ],
         [
           "Configuração incorreta da câmera",
-          57
+          66
         ],
         [
           "Switch apresentando falha",
-          37
+          41
         ],
         [
           "Câmera inoperante / sem imagem",
@@ -805,12 +805,12 @@
           11
         ],
         [
-          "Câmera desligada manualmente",
-          8
+          "Conexões do switch incorretas",
+          10
         ],
         [
-          "Conexões do switch incorretas",
-          7
+          "Câmera desligada manualmente",
+          8
         ],
         [
           "Câmera removida por terceiros",
@@ -824,7 +824,7 @@
       "top_actions": [
         [
           "Formatação do cartão de memória",
-          247
+          255
         ],
         [
           "Reinicialização da câmera (Reset)",
@@ -832,11 +832,11 @@
         ],
         [
           "Ajuste da configuração padrão da câmera",
-          80
+          91
         ],
         [
           "Inserção ou substituição do cartão de memória",
-          57
+          65
         ],
         [
           "Reposicionamento adequado da câmera",
@@ -844,11 +844,11 @@
         ],
         [
           "Substituição do switch",
-          36
+          42
         ],
         [
           "Substituição da câmera defeituosa",
-          28
+          36
         ],
         [
           "Crimpagem correta do conector RJ45",
@@ -948,8 +948,8 @@
     },
     {
       "name": "Viação Metrópole Iguatemi",
-      "maints": 149,
-      "reinc": 42,
+      "maints": 151,
+      "reinc": 44,
       "prefixes": 107,
       "top_problems": [
         [
@@ -966,19 +966,19 @@
         ],
         [
           "Switch apresentando falha",
-          40
+          41
         ],
         [
           "Câmera inoperante / sem imagem",
           38
         ],
         [
-          "RJ45 crimpado incorretamente",
-          18
+          "Câmera com infiltração",
+          19
         ],
         [
-          "Câmera com infiltração",
-          17
+          "RJ45 crimpado incorretamente",
+          18
         ],
         [
           "Câmera desligada manualmente",
@@ -1016,7 +1016,7 @@
         ],
         [
           "Substituição da câmera defeituosa",
-          77
+          78
         ],
         [
           "Reposicionamento adequado da câmera",
@@ -1024,7 +1024,7 @@
         ],
         [
           "Substituição do switch",
-          47
+          48
         ],
         [
           "Reinicialização da câmera (Reset)",
@@ -1160,13 +1160,13 @@
     },
     {
       "name": "Viação Metrópole Itaim",
-      "maints": 98,
-      "reinc": 19,
-      "prefixes": 79,
+      "maints": 101,
+      "reinc": 21,
+      "prefixes": 80,
       "top_problems": [
         [
           "Sem gravação de imagens",
-          83
+          86
         ],
         [
           "Configuração incorreta da câmera",
@@ -1174,7 +1174,7 @@
         ],
         [
           "Cabeamento rompido/danificado",
-          23
+          26
         ],
         [
           "Fusível queimado",
@@ -1190,7 +1190,7 @@
         ],
         [
           "Switch apresentando falha",
-          11
+          12
         ],
         [
           "Câmera não fixada corretamente",
@@ -1216,7 +1216,7 @@
       "top_actions": [
         [
           "Formatação do cartão de memória",
-          106
+          109
         ],
         [
           "Ajuste da configuração padrão da câmera",
@@ -1224,11 +1224,11 @@
         ],
         [
           "Inserção ou substituição do cartão de memória",
-          28
+          31
         ],
         [
           "Substituição do cabeamento",
-          20
+          23
         ],
         [
           "Substituição do fusível",
@@ -1240,7 +1240,7 @@
         ],
         [
           "Ativação da Câmera (Câmera desconectada)",
-          14
+          17
         ],
         [
           "Substituição do switch",
@@ -1266,9 +1266,9 @@
     },
     {
       "name": "Viação Metrópole M'Boi Mirim",
-      "maints": 80,
-      "reinc": 13,
-      "prefixes": 67,
+      "maints": 84,
+      "reinc": 16,
+      "prefixes": 68,
       "top_problems": [
         [
           "Sem gravação de imagens",
@@ -1292,7 +1292,7 @@
         ],
         [
           "Cabeamento rompido/danificado",
-          29
+          30
         ],
         [
           "Câmera removida por terceiros",
@@ -1311,12 +1311,12 @@
           4
         ],
         [
-          "Câmera travada",
+          "RJ45 crimpado incorretamente",
           3
         ],
         [
-          "Falha na conexão dos cabos",
-          2
+          "Câmera travada",
+          3
         ]
       ],
       "top_actions": [
@@ -1358,7 +1358,7 @@
         ],
         [
           "Reparo do cabeamento",
-          19
+          20
         ],
         [
           "Substituição do fusível",
@@ -1372,17 +1372,17 @@
     },
     {
       "name": "Viação Metrópole Pinedo",
-      "maints": 304,
-      "reinc": 135,
-      "prefixes": 169,
+      "maints": 308,
+      "reinc": 138,
+      "prefixes": 170,
       "top_problems": [
         [
           "Sem gravação de imagens",
-          409
+          411
         ],
         [
           "Switch apresentando falha",
-          112
+          113
         ],
         [
           "Câmera inoperante / sem imagem",
@@ -1398,7 +1398,7 @@
         ],
         [
           "Cabeamento rompido/danificado",
-          85
+          87
         ],
         [
           "Câmera sem cartão de memória",
@@ -1428,11 +1428,11 @@
       "top_actions": [
         [
           "Formatação do cartão de memória",
-          524
+          526
         ],
         [
           "Ajuste da configuração padrão da câmera",
-          395
+          398
         ],
         [
           "Reposicionamento adequado da câmera",
@@ -1444,11 +1444,11 @@
         ],
         [
           "Substituição do switch",
-          112
+          113
         ],
         [
           "Inserção ou substituição do cartão de memória",
-          103
+          105
         ],
         [
           "Reparo do cabeamento",
@@ -1460,7 +1460,7 @@
         ],
         [
           "Substituição da câmera defeituosa",
-          57
+          61
         ],
         [
           "Correção na conexão dos cabos",
@@ -1491,7 +1491,7 @@
         ],
         [
           "Câmera",
-          79
+          81
         ],
         [
           "Cartão de Memória",
@@ -1576,7 +1576,7 @@
       "buckets": [
         [
           "Cabeamento",
-          41
+          42
         ],
         [
           "Switch",
@@ -1584,7 +1584,7 @@
         ],
         [
           "Câmera",
-          75
+          76
         ],
         [
           "Cartão de Memória",
@@ -1601,15 +1601,15 @@
         ],
         [
           "Switch",
-          49
+          51
         ],
         [
           "Câmera",
-          132
+          135
         ],
         [
           "Cartão de Memória",
-          54
+          56
         ]
       ]
     },
@@ -1622,15 +1622,15 @@
         ],
         [
           "Switch",
-          16
+          17
         ],
         [
           "Câmera",
-          66
+          68
         ],
         [
           "Cartão de Memória",
-          89
+          90
         ]
       ]
     },
@@ -1706,7 +1706,7 @@
         ],
         [
           "Switch",
-          11
+          12
         ],
         [
           "Câmera",
@@ -1723,7 +1723,7 @@
       "buckets": [
         [
           "Cabeamento",
-          23
+          24
         ],
         [
           "Switch",
@@ -1748,7 +1748,7 @@
         ],
         [
           "Switch",
-          48
+          49
         ],
         [
           "Câmera",
@@ -55917,6 +55917,60 @@
       ]
     },
     {
+      "id": "6725060814193742513",
+      "date": "2026-12-07",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "51203",
+      "problems": [
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Câmera travada",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
       "id": "6724277810811957544",
       "date": "2026-12-07",
       "garagem": "Via Sudeste Sapopemba",
@@ -55939,6 +55993,54 @@
       ],
       "action_buckets": [
         "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725005134125621321",
+      "date": "2026-12-07",
+      "garagem": "Via Sudeste Sapopemba",
+      "prefixo": "52906",
+      "problems": [
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Câmera desligada manualmente"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725075352264829957",
+      "date": "2026-12-07",
+      "garagem": "Via Sudeste Sapopemba",
+      "prefixo": "52944",
+      "problems": [
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reparo do cabeamento",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cabeamento"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
         "Câmera"
       ]
     },
@@ -55977,6 +56079,22 @@
         "Câmera",
         "Câmera"
       ]
+    },
+    {
+      "id": "6724991956226964111",
+      "date": "2026-12-07",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61431",
+      "problems": [
+        "Câmera inoperante / sem imagem",
+        "Sem gravação de imagens"
+      ],
+      "actions": [],
+      "problem_buckets": [
+        "Câmera",
+        "Cartão de Memória"
+      ],
+      "action_buckets": []
     },
     {
       "id": "6724486022612610798",
@@ -56019,6 +56137,166 @@
         "Câmera",
         "Switch"
       ]
+    },
+    {
+      "id": "6725075390325615036",
+      "date": "2026-12-07",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61652",
+      "problems": [
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Câmera mal reposicionada",
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Switch não fixado corretamente",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Reposicionamento adequado da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Fixação adequada do switch",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Switch",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6724999513702375134",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole AE Carvalho",
+      "prefixo": "32012",
+      "problems": [
+        "Sem gravação de imagens",
+        "Câmera mal reposicionada",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reposicionamento adequado da câmera",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725024293702260089",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole AE Carvalho",
+      "prefixo": "32057",
+      "problems": [
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725066473414320918",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole Iguatemi",
+      "prefixo": "31265",
+      "problems": [
+        "Câmera inoperante / sem imagem",
+        "Sem gravação de imagens",
+        "Câmera com infiltração"
+      ],
+      "actions": [],
+      "problem_buckets": [
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ],
+      "action_buckets": []
     },
     {
       "id": "6724292210103342654",
@@ -56127,6 +56405,38 @@
       ]
     },
     {
+      "id": "6725072199541267090",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole M'Boi Mirim",
+      "prefixo": "73213",
+      "problems": [],
+      "actions": [],
+      "problem_buckets": [],
+      "action_buckets": []
+    },
+    {
+      "id": "6725070589543666934",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole M'Boi Mirim",
+      "prefixo": "73938",
+      "problems": [
+        "Falha na conexão dos cabos",
+        "Câmera mal reposicionada"
+      ],
+      "actions": [
+        "Crimpagem correta do conector RJ45",
+        "Reposicionamento adequado da câmera"
+      ],
+      "problem_buckets": [
+        "Cabeamento",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
       "id": "6724290931498024405",
       "date": "2026-12-07",
       "garagem": "Viação Metrópole Pinedo",
@@ -56154,6 +56464,36 @@
         "Cartão de Memória",
         "Câmera",
         "Cabeamento",
+        "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725077985293637923",
+      "date": "2026-12-07",
+      "garagem": "Viação Metrópole Pinedo",
+      "prefixo": "73821",
+      "problems": [
+        "Câmera inoperante / sem imagem",
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Substituição do cabeamento",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Cartão de Memória",
+        "Cabeamento",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
         "Cabeamento",
         "Câmera"
       ]
@@ -56189,6 +56529,694 @@
         "Câmera",
         "Cabeamento",
         "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725234376512534570",
+      "date": "2026-12-08",
+      "garagem": "A2 Transportes",
+      "prefixo": "68001",
+      "problems": [
+        "Câmera travada",
+        "Configuração incorreta da câmera",
+        "Câmera travada",
+        "Câmera removida por terceiros",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725236756514816744",
+      "date": "2026-12-08",
+      "garagem": "A2 Transportes",
+      "prefixo": "68162",
+      "problems": [
+        "Câmera travada",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725218266514267983",
+      "date": "2026-12-08",
+      "garagem": "A2 Transportes",
+      "prefixo": "68201",
+      "problems": [
+        "Câmera travada",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725101066894480153",
+      "date": "2026-12-08",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "51228",
+      "problems": [
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725250844193832052",
+      "date": "2026-12-08",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "52827",
+      "problems": [
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado",
+        "Falha na conexão dos cabos",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Correção da falha no switch",
+        "Correção na conexão dos cabos",
+        "Reparo do cabeamento",
+        "Substituição do cabeamento",
+        "Crimpagem correta do conector RJ45",
+        "Correção das conexões do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Switch",
+        "Cabeamento",
+        "Cabeamento",
+        "Cabeamento",
+        "Cabeamento",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6725131443765965358",
+      "date": "2026-12-08",
+      "garagem": "Via Sudeste Sapopemba",
+      "prefixo": "52061",
+      "problems": [
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725109173761090098",
+      "date": "2026-12-08",
+      "garagem": "Via Sudeste Sapopemba",
+      "prefixo": "52752",
+      "problems": [],
+      "actions": [],
+      "problem_buckets": [],
+      "action_buckets": []
+    },
+    {
+      "id": "6725102130324540207",
+      "date": "2026-12-08",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61756",
+      "problems": [
+        "Switch apresentando falha",
+        "Falha na conexão dos cabos"
+      ],
+      "actions": [
+        "Correção da falha no switch",
+        "Correção na conexão dos cabos"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Cabeamento"
+      ],
+      "action_buckets": [
+        "Switch",
+        "Cabeamento"
+      ]
+    },
+    {
+      "id": "6725123170325526022",
+      "date": "2026-12-08",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61760",
+      "problems": [
+        "Cabeamento rompido/danificado"
+      ],
+      "actions": [],
+      "problem_buckets": [
+        "Cabeamento"
+      ],
+      "action_buckets": []
+    },
+    {
+      "id": "6725168509415888798",
+      "date": "2026-12-08",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61768",
+      "problems": [
+        "Câmera inoperante / sem imagem"
+      ],
+      "actions": [],
+      "problem_buckets": [
+        "Câmera"
+      ],
+      "action_buckets": []
+    },
+    {
+      "id": "6725158409416984085",
+      "date": "2026-12-08",
+      "garagem": "Viação Grajaú",
+      "prefixo": "61818",
+      "problems": [
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725089303703756710",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole AE Carvalho",
+      "prefixo": "32014",
+      "problems": [
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Câmera mal reposicionada",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Reposicionamento adequado da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725188103709879446",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole AE Carvalho",
+      "prefixo": "32063",
+      "problems": [
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Câmera mal reposicionada",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Reposicionamento adequado da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Switch",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725218473417949023",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Iguatemi",
+      "prefixo": "31245",
+      "problems": [
+        "Câmera com infiltração",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6725120212954471248",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Itaim",
+      "prefixo": "31840",
+      "problems": [
+        "Sem gravação de imagens",
+        "Falha na conexão dos cabos",
+        "Cabeamento rompido/danificado"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Correção na conexão dos cabos",
+        "Substituição do cabeamento"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento"
+      ]
+    },
+    {
+      "id": "6725159135486399685",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Itaim",
+      "prefixo": "31939",
+      "problems": [
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6725158659543315616",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Itaim",
+      "prefixo": "73431",
+      "problems": [
+        "Conexões do switch incorretas"
+      ],
+      "actions": [
+        "Correção da falha no switch"
+      ],
+      "problem_buckets": [
+        "Switch"
+      ],
+      "action_buckets": [
+        "Switch"
+      ]
+    },
+    {
+      "id": "6725136319545359807",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole M'Boi Mirim",
+      "prefixo": "73612",
+      "problems": [],
+      "actions": [],
+      "problem_buckets": [],
+      "action_buckets": []
+    },
+    {
+      "id": "6725095119542059477",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole M'Boi Mirim",
+      "prefixo": "73928",
+      "problems": [],
+      "actions": [
+        "Ajuste da configuração padrão da câmera",
+        "Ajuste da configuração padrão da câmera",
+        "Ajuste da configuração padrão da câmera",
+        "Ajuste da configuração padrão da câmera",
+        "Ajuste da configuração padrão da câmera",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [],
+      "action_buckets": [
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725157325292766708",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Pinedo",
+      "prefixo": "73001",
+      "problems": [
+        "Câmera inoperante / sem imagem",
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Reparo do cabeamento",
+        "Crimpagem correta do conector RJ45",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Cartão de Memória",
+        "Cabeamento",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Câmera",
+        "Cabeamento",
+        "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725138455293200140",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Pinedo",
+      "prefixo": "73840",
+      "problems": [
+        "Câmera com infiltração",
+        "Câmera inoperante / sem imagem",
+        "Sem gravação de imagens",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Inserção ou substituição do cartão de memória",
+        "Substituição da câmera defeituosa",
+        "Reinicialização da câmera (Reset)",
+        "Reposicionamento adequado da câmera",
+        "Fixação adequada da câmera",
+        "Ajuste da configuração padrão da câmera",
+        "Câmera encaminhada para manutenção",
+        "Formatação do cartão de memória",
+        "Reinicialização da câmera (Reset)",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Câmera",
+        "Cartão de Memória",
+        "Câmera",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6725099185298166432",
+      "date": "2026-12-08",
+      "garagem": "Viação Metrópole Pinedo",
+      "prefixo": "73857",
+      "problems": [
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera",
+        "Switch apresentando falha",
+        "Configuração incorreta da câmera"
+      ],
+      "actions": [
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
+        "Câmera",
+        "Switch",
         "Câmera"
       ]
     }
