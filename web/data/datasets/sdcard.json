@@ -1,8 +1,8 @@
 {
   "period": {
     "start": "2026-09-02",
-    "end": "2026-12-10",
-    "label": "02/09 a 10/12/2026"
+    "end": "2026-12-11",
+    "label": "02/09 a 11/12/2026"
   },
   "kpis": {
     "prefixes": 10,
@@ -18,11 +18,11 @@
       "prefixo": "32712",
       "camera": 23,
       "inicio": "2026-09-02",
-      "fim": null,
-      "ok": 3,
+      "fim": "2026-12-10",
+      "ok": 4,
       "erro": 97,
-      "pct_ok": 3.0,
-      "pct_erro": 97.0
+      "pct_ok": 3.9603960396039604,
+      "pct_erro": 96.03960396039604
     },
     {
       "prefixo": "32712",
@@ -30,99 +30,99 @@
       "inicio": "2026-09-10",
       "fim": null,
       "ok": 57,
-      "erro": 43,
-      "pct_ok": 56.99999999999999,
-      "pct_erro": 43.0
+      "erro": 44,
+      "pct_ok": 56.43564356435643,
+      "pct_erro": 43.56435643564357
     },
     {
       "prefixo": "32708",
       "camera": 22,
       "inicio": "2026-09-02",
       "fim": "2026-10-10",
-      "ok": 61,
+      "ok": 62,
       "erro": 38,
-      "pct_ok": 61.0,
-      "pct_erro": 38.0
+      "pct_ok": 61.386138613861384,
+      "pct_erro": 37.62376237623762
     },
     {
       "prefixo": "32709",
       "camera": 22,
       "inicio": "2026-09-03",
       "fim": "2026-11-19",
-      "ok": 63,
+      "ok": 64,
       "erro": 37,
-      "pct_ok": 63.0,
-      "pct_erro": 37.0
+      "pct_ok": 63.366336633663366,
+      "pct_erro": 36.633663366336634
     },
     {
       "prefixo": "32712",
       "camera": 22,
       "inicio": "2026-09-02",
       "fim": "2026-10-08",
-      "ok": 63,
+      "ok": 64,
       "erro": 37,
-      "pct_ok": 63.0,
-      "pct_erro": 37.0
+      "pct_ok": 63.366336633663366,
+      "pct_erro": 36.633663366336634
     },
     {
       "prefixo": "32710",
       "camera": 21,
       "inicio": "2026-09-02",
       "fim": "2026-09-08",
-      "ok": 94,
+      "ok": 95,
       "erro": 6,
-      "pct_ok": 94.0,
-      "pct_erro": 6.0
+      "pct_ok": 94.05940594059405,
+      "pct_erro": 5.9405940594059405
     },
     {
       "prefixo": "32713",
       "camera": 21,
       "inicio": "2026-11-28",
       "fim": "2026-12-03",
-      "ok": 94,
+      "ok": 95,
       "erro": 6,
-      "pct_ok": 94.0,
-      "pct_erro": 6.0
+      "pct_ok": 94.05940594059405,
+      "pct_erro": 5.9405940594059405
     },
     {
       "prefixo": "32711",
       "camera": 21,
       "inicio": "2026-09-04",
       "fim": "2026-09-09",
-      "ok": 92,
+      "ok": 93,
       "erro": 3,
-      "pct_ok": 92.0,
-      "pct_erro": 3.0
+      "pct_ok": 92.07920792079209,
+      "pct_erro": 2.9702970297029703
     },
     {
       "prefixo": "32705",
       "camera": 23,
       "inicio": "2026-11-06",
       "fim": "2026-11-06",
-      "ok": 99,
+      "ok": 100,
       "erro": 1,
-      "pct_ok": 99.0,
-      "pct_erro": 1.0
+      "pct_ok": 99.00990099009901,
+      "pct_erro": 0.9900990099009901
     },
     {
       "prefixo": "32710",
       "camera": 22,
       "inicio": "2026-09-04",
       "fim": "2026-09-04",
-      "ok": 99,
+      "ok": 100,
       "erro": 1,
-      "pct_ok": 99.0,
-      "pct_erro": 1.0
+      "pct_ok": 99.00990099009901,
+      "pct_erro": 0.9900990099009901
     },
     {
       "prefixo": "32710",
       "camera": 23,
       "inicio": "2026-09-03",
       "fim": "2026-09-03",
-      "ok": 99,
+      "ok": 100,
       "erro": 1,
-      "pct_ok": 99.0,
-      "pct_erro": 1.0
+      "pct_ok": 99.00990099009901,
+      "pct_erro": 0.9900990099009901
     }
   ],
   "months": [
@@ -3486,7 +3486,7 @@
     {
       "month": 12,
       "name": "Dezembro",
-      "label": "Dezembro (01/12 a 10/12)",
+      "label": "Dezembro (01/12 a 11/12)",
       "days": [
         "01/12",
         "02/12",
@@ -3497,7 +3497,8 @@
         "07/12",
         "08/12",
         "09/12",
-        "10/12"
+        "10/12",
+        "11/12"
       ],
       "rows": [
         {
@@ -3513,29 +3514,32 @@
             "ok",
             "ok",
             "ok",
-            "ok"
-          ]
-        },
-        {
-          "prefixo": "32704",
-          "camera": 22,
-          "seq": [
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
             "ok",
             "ok"
           ]
         },
         {
           "prefixo": "32704",
+          "camera": 22,
+          "seq": [
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "prefixo": "32704",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3561,29 +3565,32 @@
             "ok",
             "ok",
             "ok",
-            "ok"
-          ]
-        },
-        {
-          "prefixo": "32705",
-          "camera": 22,
-          "seq": [
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
             "ok",
             "ok"
           ]
         },
         {
           "prefixo": "32705",
+          "camera": 22,
+          "seq": [
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "prefixo": "32705",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3609,29 +3616,32 @@
             "ok",
             "ok",
             "ok",
-            "ok"
-          ]
-        },
-        {
-          "prefixo": "32706",
-          "camera": 22,
-          "seq": [
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
             "ok",
             "ok"
           ]
         },
         {
           "prefixo": "32706",
+          "camera": 22,
+          "seq": [
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "prefixo": "32706",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3657,32 +3667,35 @@
             "off",
             "off",
             "off",
-            "off"
-          ]
-        },
-        {
-          "prefixo": "32707",
-          "camera": 22,
-          "seq": [
-            "off",
-            "off",
-            "ok",
-            "off",
-            "off",
-            "off",
-            "off",
-            "off",
             "off",
             "off"
           ]
         },
         {
           "prefixo": "32707",
+          "camera": 22,
+          "seq": [
+            "off",
+            "off",
+            "ok",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off",
+            "off"
+          ]
+        },
+        {
+          "prefixo": "32707",
           "camera": 23,
           "seq": [
             "off",
             "off",
             "ok",
+            "off",
             "off",
             "off",
             "off",
@@ -3705,29 +3718,32 @@
             "ok",
             "ok",
             "ok",
-            "ok"
-          ]
-        },
-        {
-          "prefixo": "32708",
-          "camera": 22,
-          "seq": [
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
-            "ok",
             "ok",
             "ok"
           ]
         },
         {
           "prefixo": "32708",
+          "camera": 22,
+          "seq": [
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "prefixo": "32708",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3753,6 +3769,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3769,6 +3786,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3776,6 +3794,7 @@
           "prefixo": "32709",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3801,6 +3820,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3817,6 +3837,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3824,6 +3845,7 @@
           "prefixo": "32710",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3849,6 +3871,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3865,6 +3888,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3872,6 +3896,7 @@
           "prefixo": "32711",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3894,6 +3919,7 @@
             "ok",
             "erro",
             "ok",
+            "erro",
             "erro",
             "erro",
             "erro",
@@ -3913,6 +3939,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3929,7 +3956,8 @@
             "erro",
             "erro",
             "erro",
-            "erro"
+            "erro",
+            "ok"
           ]
         },
         {
@@ -3939,6 +3967,7 @@
             "erro",
             "erro",
             "erro",
+            "ok",
             "ok",
             "ok",
             "ok",
@@ -3961,6 +3990,7 @@
             "ok",
             "ok",
             "ok",
+            "ok",
             "ok"
           ]
         },
@@ -3968,6 +3998,7 @@
           "prefixo": "32713",
           "camera": 23,
           "seq": [
+            "ok",
             "ok",
             "ok",
             "ok",
