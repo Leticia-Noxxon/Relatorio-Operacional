@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-16T19:21:44",
+  "coletado_em": "2026-12-17T15:40:39",
   "posicoes": [
     21,
     22,
@@ -176,9 +176,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -838,6 +838,18 @@
       "garagem": "A2 TRANSPORTES"
     },
     {
+      "prefixo": "68154",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
       "prefixo": "68155",
       "cameras": [
         {
@@ -1420,6 +1432,18 @@
       "garagem": "A2 TRANSPORTES"
     },
     {
+      "prefixo": "68256",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
       "prefixo": "68258",
       "cameras": [
         {
@@ -1463,18 +1487,6 @@
           "off": 1,
           "sd": 0,
           "falha": 1
-        }
-      ],
-      "garagem": "A2 TRANSPORTES"
-    },
-    {
-      "prefixo": "68265",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -1544,9 +1556,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -2001,8 +2013,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -2456,9 +2468,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -2471,24 +2483,6 @@
           "off": 0,
           "sd": 0,
           "falha": 0
-        }
-      ],
-      "garagem": "A2 TRANSPORTES"
-    },
-    {
-      "prefixo": "68421",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -2578,6 +2572,24 @@
       "garagem": "A2 TRANSPORTES"
     },
     {
+      "prefixo": "68421",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
       "prefixo": "68422",
       "cameras": [
         {
@@ -2597,18 +2609,6 @@
           "off": 1,
           "sd": 0,
           "falha": 1
-        }
-      ],
-      "garagem": "A2 TRANSPORTES"
-    },
-    {
-      "prefixo": "68424",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -2726,9 +2726,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -3302,9 +3302,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -3353,6 +3353,24 @@
     },
     {
       "prefixo": "68524",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
+      "prefixo": "68525",
       "cameras": [
         {
           "pos": 21,
@@ -4072,24 +4090,6 @@
       "garagem": "A2 TRANSPORTES"
     },
     {
-      "prefixo": "68570",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 1,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "A2 TRANSPORTES"
-    },
-    {
       "prefixo": "68577",
       "cameras": [
         {
@@ -4241,6 +4241,18 @@
     },
     {
       "prefixo": "68636",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
+      "prefixo": "68651",
       "cameras": [
         {
           "pos": 21,
@@ -4436,9 +4448,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -4485,8 +4497,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -4523,18 +4535,6 @@
           "off": 1,
           "sd": 0,
           "falha": 1
-        }
-      ],
-      "garagem": "A2 TRANSPORTES"
-    },
-    {
-      "prefixo": "68811",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "A2 TRANSPORTES"
@@ -5326,6 +5326,24 @@
       "garagem": "A2 TRANSPORTES"
     },
     {
+      "prefixo": "68570",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "A2 TRANSPORTES"
+    },
+    {
       "prefixo": "68571",
       "cameras": [
         {
@@ -5619,8 +5637,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -5817,8 +5835,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
@@ -6086,9 +6104,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -6628,18 +6646,6 @@
       "garagem": "ALFA RODOBUS"
     },
     {
-      "prefixo": "86030",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "ALFA RODOBUS"
-    },
-    {
       "prefixo": "86031",
       "cameras": [
         {
@@ -6956,9 +6962,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "ALFA RODOBUS"
@@ -7552,18 +7558,6 @@
       "garagem": "ALFA RODOBUS"
     },
     {
-      "prefixo": "86162",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "ALFA RODOBUS"
-    },
-    {
       "prefixo": "86163",
       "cameras": [
         {
@@ -8026,18 +8020,6 @@
       "garagem": "ALFA RODOBUS"
     },
     {
-      "prefixo": "86329",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "ALFA RODOBUS"
-    },
-    {
       "prefixo": "86330",
       "cameras": [
         {
@@ -8054,9 +8036,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "ALFA RODOBUS"
@@ -8363,18 +8345,6 @@
     },
     {
       "prefixo": "86487",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "ALFA RODOBUS"
-    },
-    {
-      "prefixo": "86500",
       "cameras": [
         {
           "pos": 21,
@@ -9592,6 +9562,18 @@
       "garagem": "Alfa Rodobus SPE"
     },
     {
+      "prefixo": "35504",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "Alfa Rodobus SPE"
+    },
+    {
       "prefixo": "35505",
       "cameras": [
         {
@@ -9605,18 +9587,6 @@
     },
     {
       "prefixo": "35508",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "Alfa Rodobus SPE"
-    },
-    {
-      "prefixo": "35511",
       "cameras": [
         {
           "pos": 21,
@@ -9761,6 +9731,18 @@
     },
     {
       "prefixo": "35523",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "Alfa Rodobus SPE"
+    },
+    {
+      "prefixo": "35524",
       "cameras": [
         {
           "pos": 21,
@@ -9965,18 +9947,6 @@
     },
     {
       "prefixo": "35717",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "Alfa Rodobus SPE"
-    },
-    {
-      "prefixo": "35718",
       "cameras": [
         {
           "pos": 21,
@@ -10604,9 +10574,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "Alfa Rodobus SPE"
@@ -11277,8 +11247,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -11361,8 +11331,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -11405,6 +11375,48 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO"
+    },
+    {
+      "prefixo": "82421",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 26,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -11859,8 +11871,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -11930,9 +11942,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -12818,9 +12830,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -12851,30 +12863,6 @@
           "off": 0,
           "sd": 1,
           "falha": 1
-        }
-      ],
-      "garagem": "GATO PRETO"
-    },
-    {
-      "prefixo": "82508",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "GATO PRETO"
@@ -12929,6 +12917,30 @@
     },
     {
       "prefixo": "82512",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO"
+    },
+    {
+      "prefixo": "82513",
       "cameras": [
         {
           "pos": 21,
@@ -13689,8 +13701,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -13796,21 +13808,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "GATO PRETO"
@@ -13912,6 +13924,30 @@
       "garagem": "GATO PRETO"
     },
     {
+      "prefixo": "82584",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO"
+    },
+    {
       "prefixo": "82585",
       "cameras": [
         {
@@ -13940,9 +13976,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -14084,21 +14120,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "GATO PRETO"
@@ -15542,21 +15578,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -15736,30 +15772,6 @@
       "garagem": "GATO PRETO"
     },
     {
-      "prefixo": "82736",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "GATO PRETO"
-    },
-    {
       "prefixo": "82751",
       "cameras": [
         {
@@ -15818,18 +15830,6 @@
         },
         {
           "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "GATO PRETO"
-    },
-    {
-      "prefixo": "82773",
-      "cameras": [
-        {
-          "pos": 21,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -16055,6 +16055,30 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO"
+    },
+    {
+      "prefixo": "82736",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -16683,8 +16707,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO"
@@ -17060,9 +17084,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -17240,9 +17264,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO A1"
@@ -17367,8 +17391,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO A1"
@@ -17384,9 +17408,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -17453,6 +17477,48 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO A1"
+    },
+    {
+      "prefixo": "12475",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 26,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO A1"
@@ -17849,6 +17915,30 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "GATO PRETO A1"
+    },
+    {
+      "prefixo": "12595",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -18446,15 +18536,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "GATO PRETO A1"
@@ -18639,8 +18729,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -19442,9 +19532,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -19454,9 +19544,9 @@
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - AE CARVALHO"
@@ -19905,8 +19995,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -20042,9 +20132,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -20378,9 +20468,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -20409,8 +20499,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -21339,8 +21429,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -22424,9 +22514,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - AE CARVALHO"
@@ -22448,9 +22538,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - AE CARVALHO"
@@ -22952,9 +23042,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - AE CARVALHO"
@@ -23552,9 +23642,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - AE CARVALHO"
@@ -24447,8 +24537,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -24662,9 +24752,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -24728,9 +24818,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -24869,6 +24959,30 @@
     },
     {
       "prefixo": "31363",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE - EXPANDIR"
+    },
+    {
+      "prefixo": "31364",
       "cameras": [
         {
           "pos": 21,
@@ -25376,21 +25490,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - EXPANDIR"
@@ -25533,8 +25647,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - EXPANDIR"
@@ -25749,8 +25863,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - EXPANDIR"
@@ -26181,8 +26295,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - EXPANDIR"
@@ -26768,51 +26882,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 24,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 25,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 26,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        }
-      ],
-      "garagem": "METRÓPOLE - IGUATEMI"
-    },
-    {
-      "prefixo": "31095",
-      "cameras": [
-        {
-          "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -26823,8 +26895,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 24,
@@ -26936,8 +27008,8 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
@@ -27016,73 +27088,31 @@
       "garagem": "METRÓPOLE - IGUATEMI"
     },
     {
-      "prefixo": "31215",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - IGUATEMI"
-    },
-    {
       "prefixo": "31216",
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -27417,8 +27447,8 @@
         {
           "pos": 24,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 25,
@@ -27968,9 +27998,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -28785,8 +28815,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -28797,14 +28827,14 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 24,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 25,
@@ -28917,14 +28947,14 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -29396,33 +29426,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - IGUATEMI"
-    },
-    {
-      "prefixo": "31660",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -29585,30 +29591,6 @@
     },
     {
       "prefixo": "31667",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - IGUATEMI"
-    },
-    {
-      "prefixo": "31668",
       "cameras": [
         {
           "pos": 21,
@@ -29835,8 +29817,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -30152,9 +30134,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - IGUATEMI"
@@ -30530,9 +30512,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -31064,9 +31046,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -31546,6 +31528,30 @@
       "garagem": "METRÓPOLE - IGUATEMI"
     },
     {
+      "prefixo": "31951",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE - IGUATEMI"
+    },
+    {
       "prefixo": "31952",
       "cameras": [
         {
@@ -31595,30 +31601,6 @@
     },
     {
       "prefixo": "31954",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - IGUATEMI"
-    },
-    {
-      "prefixo": "31955",
       "cameras": [
         {
           "pos": 21,
@@ -32612,9 +32594,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -32997,8 +32979,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -33500,9 +33482,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -34076,9 +34058,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -35474,9 +35456,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -36567,8 +36549,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -37352,9 +37334,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -37604,21 +37586,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -38307,8 +38289,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -38612,21 +38594,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - IMPERADOR"
@@ -38636,8 +38618,8 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
@@ -38666,9 +38648,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -39862,6 +39844,30 @@
       "garagem": "METRÓPOLE - IMPERADOR"
     },
     {
+      "prefixo": "31795",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        }
+      ],
+      "garagem": "METRÓPOLE - IMPERADOR"
+    },
+    {
       "prefixo": "31796",
       "cameras": [
         {
@@ -39939,8 +39945,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
@@ -40790,9 +40796,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -40808,21 +40814,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -41090,9 +41096,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -41321,6 +41327,48 @@
     },
     {
       "prefixo": "31087",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE - ITAIM"
+    },
+    {
+      "prefixo": "31102",
       "cameras": [
         {
           "pos": 21,
@@ -41810,15 +41858,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -42388,48 +42436,6 @@
       "garagem": "METRÓPOLE - ITAIM"
     },
     {
-      "prefixo": "31835",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - ITAIM"
-    },
-    {
       "prefixo": "31836",
       "cameras": [
         {
@@ -42921,8 +42927,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -43202,15 +43208,15 @@
         },
         {
           "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
           "off": 1,
           "sd": 0,
           "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 25,
@@ -43364,9 +43370,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -43640,15 +43646,15 @@
         },
         {
           "pos": 22,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -44012,9 +44018,27 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE - ITAIM"
+    },
+    {
+      "prefixo": "32128",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -44102,9 +44126,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -44330,9 +44354,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -44342,9 +44366,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -44864,9 +44888,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -45302,9 +45326,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -45590,9 +45614,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -45983,48 +46007,6 @@
           "off": 0,
           "sd": 0,
           "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - ITAIM"
-    },
-    {
-      "prefixo": "32507",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -46864,6 +46846,48 @@
       "garagem": "METRÓPOLE - ITAIM"
     },
     {
+      "prefixo": "32507",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 26,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "METRÓPOLE - ITAIM"
+    },
+    {
       "prefixo": "32508",
       "cameras": [
         {
@@ -47048,15 +47072,15 @@
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
@@ -47249,6 +47273,48 @@
           "off": 0,
           "sd": 1,
           "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE - ITAIM"
+    },
+    {
+      "prefixo": "32518",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
@@ -48333,8 +48399,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -48453,8 +48519,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE - ITAIM"
@@ -48614,9 +48680,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -48951,8 +49017,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -49352,21 +49418,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE - MBOI - MIRIM"
@@ -50759,30 +50825,6 @@
     },
     {
       "prefixo": "73420",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE - MBOI - MIRIM"
-    },
-    {
-      "prefixo": "73421",
       "cameras": [
         {
           "pos": 21,
@@ -52899,8 +52941,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -53378,9 +53420,9 @@
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
@@ -54303,8 +54345,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -54758,9 +54800,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -54770,9 +54812,9 @@
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
@@ -54959,48 +55001,6 @@
           "off": 0,
           "sd": 1,
           "falha": 1
-        }
-      ],
-      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
-    },
-    {
-      "prefixo": "73008",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -55670,9 +55670,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -55924,30 +55924,6 @@
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
     },
     {
-      "prefixo": "73501",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 1,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
-    },
-    {
       "prefixo": "73502",
       "cameras": [
         {
@@ -55967,30 +55943,6 @@
           "off": 0,
           "sd": 0,
           "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
-    },
-    {
-      "prefixo": "73503",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -56021,6 +55973,48 @@
     },
     {
       "prefixo": "73768",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
+    },
+    {
+      "prefixo": "73770",
       "cameras": [
         {
           "pos": 21,
@@ -56626,6 +56620,48 @@
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
     },
     {
+      "prefixo": "73798",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
+    },
+    {
       "prefixo": "73801",
       "cameras": [
         {
@@ -56972,9 +57008,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -56990,9 +57026,9 @@
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
@@ -57363,8 +57399,8 @@
         {
           "pos": 24,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 25,
@@ -59013,8 +59049,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -59594,9 +59630,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -60080,15 +60116,15 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -60464,9 +60500,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -60641,6 +60677,48 @@
     },
     {
       "prefixo": "73904",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
+    },
+    {
+      "prefixo": "73905",
       "cameras": [
         {
           "pos": 21,
@@ -61292,9 +61370,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -61797,8 +61875,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -61934,14 +62012,14 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
@@ -62132,9 +62210,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
@@ -62199,8 +62277,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 24,
@@ -62770,48 +62848,6 @@
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
     },
     {
-      "prefixo": "73770",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
-    },
-    {
       "prefixo": "73772",
       "cameras": [
         {
@@ -63358,48 +63394,6 @@
       "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
     },
     {
-      "prefixo": "73798",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "METRÓPOLE PAULISTA - DEPINEDO"
-    },
-    {
       "prefixo": "73799",
       "cameras": [
         {
@@ -63650,15 +63644,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -64064,15 +64058,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -64262,15 +64256,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -64982,9 +64976,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -65109,8 +65103,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -65915,24 +65909,6 @@
     },
     {
       "prefixo": "16158",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
-      "prefixo": "16159",
       "cameras": [
         {
           "pos": 21,
@@ -66850,24 +66826,6 @@
       "garagem": "NORTE BUSS A1"
     },
     {
-      "prefixo": "16215",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
       "prefixo": "16216",
       "cameras": [
         {
@@ -66976,6 +66934,42 @@
       "garagem": "NORTE BUSS A1"
     },
     {
+      "prefixo": "16222",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
+      "prefixo": "16223",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
       "prefixo": "16383",
       "cameras": [
         {
@@ -67078,42 +67072,6 @@
           "pos": 22,
           "off": 0,
           "sd": 1,
-          "falha": 1
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
-      "prefixo": "16222",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
-      "prefixo": "16223",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
           "falha": 1
         }
       ],
@@ -68744,9 +68702,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -70166,15 +70124,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -70252,7 +70210,25 @@
       "garagem": "NORTE BUSS A1"
     },
     {
-      "prefixo": "16447",
+      "prefixo": "16437",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
+      "prefixo": "16438",
       "cameras": [
         {
           "pos": 21,
@@ -70265,6 +70241,24 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
+      "prefixo": "16447",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -70702,42 +70696,6 @@
       "garagem": "NORTE BUSS A1"
     },
     {
-      "prefixo": "16437",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
-      "prefixo": "16438",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
       "prefixo": "16439",
       "cameras": [
         {
@@ -70778,15 +70736,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -71408,9 +71366,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -71966,15 +71924,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A1"
@@ -72741,6 +72699,24 @@
         {
           "pos": 21,
           "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
+      "prefixo": "16609",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
           "sd": 0,
           "falha": 0
         },
@@ -73047,8 +73023,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
@@ -74242,6 +74218,24 @@
       "garagem": "NORTE BUSS A1"
     },
     {
+      "prefixo": "16977",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A1"
+    },
+    {
       "prefixo": "16995",
       "cameras": [
         {
@@ -74300,9 +74294,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -74591,24 +74585,6 @@
     },
     {
       "prefixo": "16970",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A1"
-    },
-    {
-      "prefixo": "16977",
       "cameras": [
         {
           "pos": 21,
@@ -75027,8 +75003,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -75278,9 +75254,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -75293,18 +75269,6 @@
           "off": 1,
           "sd": 0,
           "falha": 1
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
-      "prefixo": "26047",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -75356,9 +75320,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -75455,6 +75419,18 @@
     },
     {
       "prefixo": "26065",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
+      "prefixo": "26066",
       "cameras": [
         {
           "pos": 21,
@@ -76502,9 +76478,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -76658,15 +76634,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -76736,9 +76712,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -76868,9 +76844,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -77230,18 +77206,6 @@
       "garagem": "NORTE BUSS A2"
     },
     {
-      "prefixo": "26278",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
       "prefixo": "26283",
       "cameras": [
         {
@@ -77356,18 +77320,6 @@
       "garagem": "NORTE BUSS A2"
     },
     {
-      "prefixo": "26302",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
       "prefixo": "26305",
       "cameras": [
         {
@@ -77453,6 +77405,24 @@
     },
     {
       "prefixo": "26322",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
+      "prefixo": "26323",
       "cameras": [
         {
           "pos": 21,
@@ -77548,24 +77518,6 @@
       "garagem": "NORTE BUSS A2"
     },
     {
-      "prefixo": "26339",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
       "prefixo": "26341",
       "cameras": [
         {
@@ -77591,18 +77543,6 @@
     },
     {
       "prefixo": "26346",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
-      "prefixo": "26347",
       "cameras": [
         {
           "pos": 21,
@@ -77660,9 +77600,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -77728,6 +77668,42 @@
       "garagem": "NORTE BUSS A2"
     },
     {
+      "prefixo": "26368",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
+      "prefixo": "26370",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
+      "prefixo": "26371",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
       "prefixo": "26116",
       "cameras": [
         {
@@ -77764,37 +77740,13 @@
       "garagem": "NORTE BUSS A2"
     },
     {
-      "prefixo": "26368",
+      "prefixo": "26373",
       "cameras": [
         {
           "pos": 21,
           "off": 0,
           "sd": 0,
           "falha": 0
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
-      "prefixo": "26370",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        }
-      ],
-      "garagem": "NORTE BUSS A2"
-    },
-    {
-      "prefixo": "26373",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
         },
         {
           "pos": 22,
@@ -77996,8 +77948,8 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         }
       ],
@@ -78454,6 +78406,24 @@
       "garagem": "NORTE BUSS A2"
     },
     {
+      "prefixo": "26478",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
       "prefixo": "26479",
       "cameras": [
         {
@@ -78596,9 +78566,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -78704,8 +78674,8 @@
         },
         {
           "pos": 22,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         }
       ],
@@ -78794,8 +78764,8 @@
         },
         {
           "pos": 22,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         }
       ],
@@ -78892,6 +78862,24 @@
       "garagem": "NORTE BUSS A2"
     },
     {
+      "prefixo": "26519",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "NORTE BUSS A2"
+    },
+    {
       "prefixo": "26521",
       "cameras": [
         {
@@ -78950,15 +78938,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "NORTE BUSS A2"
@@ -79334,8 +79322,8 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         }
       ],
@@ -79826,15 +79814,15 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -79910,21 +79898,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
@@ -79934,9 +79922,9 @@
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
@@ -80571,14 +80559,14 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -80595,8 +80583,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
@@ -80810,21 +80798,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -81410,21 +81398,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -81482,21 +81470,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -81512,9 +81500,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -81560,9 +81548,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -83631,8 +83619,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -83817,8 +83805,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -83841,8 +83829,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -83984,9 +83972,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -84155,30 +84143,6 @@
           "off": 0,
           "sd": 1,
           "falha": 1
-        }
-      ],
-      "garagem": "SANTA BRÍGIDA"
-    },
-    {
-      "prefixo": "11442",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -85576,6 +85540,30 @@
       "garagem": "SANTA BRÍGIDA"
     },
     {
+      "prefixo": "11521",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "SANTA BRÍGIDA"
+    },
+    {
       "prefixo": "11734",
       "cameras": [
         {
@@ -85659,14 +85647,14 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -85821,8 +85809,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -85832,21 +85820,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -86144,21 +86132,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -87459,8 +87447,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -87662,9 +87650,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -88028,30 +88016,6 @@
         },
         {
           "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "SANTA BRÍGIDA"
-    },
-    {
-      "prefixo": "11521",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 1,
-          "falha": 1
-        },
-        {
-          "pos": 23,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -88544,21 +88508,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -89127,8 +89091,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -89445,8 +89409,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -89888,9 +89852,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -89912,9 +89876,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -90868,6 +90832,30 @@
       "garagem": "SANTA BRÍGIDA"
     },
     {
+      "prefixo": "11741",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "SANTA BRÍGIDA"
+    },
+    {
       "prefixo": "10008",
       "cameras": [
         {
@@ -91016,9 +91004,9 @@
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
@@ -91755,14 +91743,14 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -92036,30 +92024,6 @@
         },
         {
           "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "SANTA BRÍGIDA"
-    },
-    {
-      "prefixo": "11741",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -93200,21 +93164,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -93728,21 +93692,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -94568,21 +94532,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -95140,6 +95104,30 @@
       "garagem": "SANTA BRÍGIDA"
     },
     {
+      "prefixo": "11874",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "SANTA BRÍGIDA"
+    },
+    {
       "prefixo": "11878",
       "cameras": [
         {
@@ -95336,21 +95324,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -96446,9 +96434,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -96766,30 +96754,6 @@
       "garagem": "SANTA BRÍGIDA"
     },
     {
-      "prefixo": "11874",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "SANTA BRÍGIDA"
-    },
-    {
       "prefixo": "11875",
       "cameras": [
         {
@@ -96818,21 +96782,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -97034,21 +96998,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "SANTA BRÍGIDA"
@@ -97958,21 +97922,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -98198,9 +98162,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -98270,21 +98234,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -98918,21 +98882,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -100035,8 +99999,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -101523,8 +101487,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 24,
@@ -102206,9 +102170,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -102255,8 +102219,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -102315,26 +102279,26 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 24,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 25,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 26,
@@ -102855,8 +102819,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 23,
@@ -103352,21 +103316,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -103520,21 +103484,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -103737,8 +103701,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -103880,21 +103844,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -105416,15 +105380,15 @@
         },
         {
           "pos": 22,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -105711,8 +105675,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -106892,9 +106856,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -107270,9 +107234,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -107324,39 +107288,39 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -107404,6 +107368,48 @@
       "garagem": "VIA SUDESTE"
     },
     {
+      "prefixo": "52124",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
       "prefixo": "52125",
       "cameras": [
         {
@@ -107426,9 +107432,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -107573,48 +107579,6 @@
     },
     {
       "prefixo": "52130",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
-      "prefixo": "52131",
       "cameras": [
         {
           "pos": 21,
@@ -108278,9 +108242,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -108752,9 +108716,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -108824,6 +108788,30 @@
         },
         {
           "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
+      "prefixo": "52400",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -109432,48 +109420,6 @@
       "garagem": "VIA SUDESTE"
     },
     {
-      "prefixo": "52756",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 24,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 25,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
       "prefixo": "51159",
       "cameras": [
         {
@@ -109814,9 +109760,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -109979,30 +109925,6 @@
     },
     {
       "prefixo": "51316",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
-      "prefixo": "51317",
       "cameras": [
         {
           "pos": 21,
@@ -110458,30 +110380,6 @@
       "garagem": "VIA SUDESTE"
     },
     {
-      "prefixo": "52216",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
       "prefixo": "52217",
       "cameras": [
         {
@@ -110781,8 +110679,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -110975,6 +110873,132 @@
           "off": 0,
           "sd": 0,
           "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
+      "prefixo": "52508",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
+      "prefixo": "52509",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
+      "prefixo": "52756",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -111784,6 +111808,48 @@
       "garagem": "VIA SUDESTE"
     },
     {
+      "prefixo": "52793",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        }
+      ],
+      "garagem": "VIA SUDESTE"
+    },
+    {
       "prefixo": "52794",
       "cameras": [
         {
@@ -111884,9 +111950,9 @@
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
@@ -112088,33 +112154,33 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -112484,9 +112550,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -112574,9 +112640,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -113456,9 +113522,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -114818,9 +114884,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -114845,48 +114911,6 @@
           "off": 0,
           "sd": 0,
           "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
-      "prefixo": "52870",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -115257,8 +115281,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -116534,9 +116558,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -116558,9 +116582,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -116589,8 +116613,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 24,
@@ -116782,48 +116806,6 @@
       "garagem": "VIA SUDESTE"
     },
     {
-      "prefixo": "52943",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
       "prefixo": "52944",
       "cameras": [
         {
@@ -116992,90 +116974,6 @@
       "garagem": "VIA SUDESTE"
     },
     {
-      "prefixo": "52508",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 1,
-          "falha": 1
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
-      "prefixo": "52509",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 0,
-          "sd": 1,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 23,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 24,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 25,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        },
-        {
-          "pos": 26,
-          "off": 0,
-          "sd": 0,
-          "falha": 0
-        }
-      ],
-      "garagem": "VIA SUDESTE"
-    },
-    {
       "prefixo": "52510",
       "cameras": [
         {
@@ -117188,8 +117086,8 @@
         },
         {
           "pos": 25,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
@@ -117338,9 +117236,9 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
@@ -117987,8 +117885,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -118214,9 +118112,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -118371,8 +118269,8 @@
         {
           "pos": 26,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "VIA SUDESTE"
@@ -118874,9 +118772,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -119462,9 +119360,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -120194,9 +120092,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -120452,21 +120350,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -120932,30 +120830,6 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        }
-      ],
-      "garagem": "VIAÇÃO GRAJAÚ"
-    },
-    {
-      "prefixo": "61292",
-      "cameras": [
-        {
-          "pos": 21,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -120969,8 +120843,8 @@
         {
           "pos": 23,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -121268,33 +121142,33 @@
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
-          "sd": 0,
+          "off": 0,
+          "sd": 1,
           "falha": 1
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -122924,9 +122798,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -123729,8 +123603,8 @@
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -124652,9 +124526,9 @@
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
@@ -124688,8 +124562,8 @@
         },
         {
           "pos": 24,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         },
         {
@@ -124856,9 +124730,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -125312,6 +125186,48 @@
       "cameras": [
         {
           "pos": 21,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 22,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 23,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 25,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        },
+        {
+          "pos": 26,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "VIAÇÃO GRAJAÚ"
+    },
+    {
+      "prefixo": "61556",
+      "cameras": [
+        {
+          "pos": 21,
           "off": 0,
           "sd": 0,
           "falha": 0
@@ -125330,9 +125246,9 @@
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
@@ -125408,9 +125324,9 @@
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -125804,20 +125720,20 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
-          "off": 0,
-          "sd": 1,
+          "off": 1,
+          "sd": 0,
           "falha": 1
         }
       ],
@@ -125924,21 +125840,21 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -126434,9 +126350,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
@@ -126926,9 +126842,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -126962,15 +126878,15 @@
         },
         {
           "pos": 25,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -127233,8 +127149,8 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 22,
@@ -127274,9 +127190,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -127430,9 +127346,9 @@
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -128013,8 +127929,8 @@
         {
           "pos": 25,
           "off": 0,
-          "sd": 0,
-          "falha": 0
+          "sd": 1,
+          "falha": 1
         },
         {
           "pos": 26,
@@ -128492,9 +128408,9 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 22,
@@ -128708,9 +128624,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -129039,14 +128955,14 @@
         {
           "pos": 21,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 22,
           "off": 0,
-          "sd": 1,
-          "falha": 1
+          "sd": 0,
+          "falha": 0
         },
         {
           "pos": 23,
@@ -129362,9 +129278,9 @@
         },
         {
           "pos": 26,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -129500,39 +129416,39 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -129686,9 +129602,9 @@
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
@@ -131186,9 +131102,9 @@
         },
         {
           "pos": 22,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 23,
@@ -131282,9 +131198,9 @@
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
@@ -131360,9 +131276,9 @@
         },
         {
           "pos": 23,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 24,
@@ -132104,39 +132020,39 @@
       "cameras": [
         {
           "pos": 21,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 22,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 23,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 24,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 25,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         },
         {
           "pos": 26,
-          "off": 1,
+          "off": 0,
           "sd": 0,
-          "falha": 1
+          "falha": 0
         }
       ],
       "garagem": "VIAÇÃO GRAJAÚ"
@@ -132710,9 +132626,9 @@
         },
         {
           "pos": 24,
-          "off": 0,
+          "off": 1,
           "sd": 0,
-          "falha": 0
+          "falha": 1
         },
         {
           "pos": 25,
@@ -132724,48 +132640,6 @@
           "pos": 26,
           "off": 0,
           "sd": 1,
-          "falha": 1
-        }
-      ],
-      "garagem": "VIAÇÃO GRAJAÚ"
-    },
-    {
-      "prefixo": "61810",
-      "cameras": [
-        {
-          "pos": 21,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 22,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 23,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 24,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 25,
-          "off": 1,
-          "sd": 0,
-          "falha": 1
-        },
-        {
-          "pos": 26,
-          "off": 1,
-          "sd": 0,
           "falha": 1
         }
       ],
@@ -133061,6 +132935,48 @@
     },
     {
       "prefixo": "61818",
+      "cameras": [
+        {
+          "pos": 21,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 22,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 23,
+          "off": 0,
+          "sd": 1,
+          "falha": 1
+        },
+        {
+          "pos": 24,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 25,
+          "off": 0,
+          "sd": 0,
+          "falha": 0
+        },
+        {
+          "pos": 26,
+          "off": 1,
+          "sd": 0,
+          "falha": 1
+        }
+      ],
+      "garagem": "VIAÇÃO GRAJAÚ"
+    },
+    {
+      "prefixo": "61819",
       "cameras": [
         {
           "pos": 21,
@@ -133397,10 +133313,10 @@
     }
   ],
   "totais": {
-    "veiculos_problema": 1403,
-    "cameras_problema": 2278,
-    "veiculos_erro_sd": 584,
-    "cameras_erro_sd": 711,
+    "veiculos_problema": 1429,
+    "cameras_problema": 2315,
+    "veiculos_erro_sd": 619,
+    "cameras_erro_sd": 750,
     "unidades": 19
   },
   "all": [
@@ -133408,41 +133324,41 @@
       "operadora_id": 692,
       "unidade": "A2 TRANSPORTES",
       "regiao": "Sul",
-      "veiculos_problema": 216,
-      "veiculos_erro_sd": 30,
-      "camera_100_offline": 222,
-      "camera_erro_sd": 30,
-      "camera_21_problema": 184,
+      "veiculos_problema": 217,
+      "veiculos_erro_sd": 33,
+      "camera_100_offline": 221,
+      "camera_erro_sd": 33,
+      "camera_21_problema": 186,
       "camera_retirada": 3,
-      "cameras_problema": 252,
-      "total_veiculos": 461,
+      "cameras_problema": 254,
+      "total_veiculos": 462,
       "metropole": false
     },
     {
       "operadora_id": 696,
       "unidade": "VIA SUDESTE",
       "regiao": "Sudeste",
-      "veiculos_problema": 178,
-      "veiculos_erro_sd": 104,
-      "camera_100_offline": 174,
-      "camera_erro_sd": 145,
-      "camera_21_problema": 66,
+      "veiculos_problema": 185,
+      "veiculos_erro_sd": 109,
+      "camera_100_offline": 187,
+      "camera_erro_sd": 150,
+      "camera_21_problema": 74,
       "camera_retirada": 0,
-      "cameras_problema": 319,
-      "total_veiculos": 640,
+      "cameras_problema": 337,
+      "total_veiculos": 638,
       "metropole": false
     },
     {
       "operadora_id": 684,
       "unidade": "VIAÇÃO GRAJAÚ",
       "regiao": "Sul",
-      "veiculos_problema": 177,
-      "veiculos_erro_sd": 60,
-      "camera_100_offline": 324,
+      "veiculos_problema": 174,
+      "veiculos_erro_sd": 62,
+      "camera_100_offline": 313,
       "camera_erro_sd": 69,
-      "camera_21_problema": 72,
+      "camera_21_problema": 71,
       "camera_retirada": 8,
-      "cameras_problema": 393,
+      "cameras_problema": 382,
       "total_veiculos": 407,
       "metropole": false
     },
@@ -133450,55 +133366,55 @@
       "operadora_id": 689,
       "unidade": "SANTA BRÍGIDA",
       "regiao": "Leste",
-      "veiculos_problema": 163,
-      "veiculos_erro_sd": 116,
-      "camera_100_offline": 103,
-      "camera_erro_sd": 135,
-      "camera_21_problema": 67,
+      "veiculos_problema": 169,
+      "veiculos_erro_sd": 122,
+      "camera_100_offline": 109,
+      "camera_erro_sd": 142,
+      "camera_21_problema": 68,
       "camera_retirada": 0,
-      "cameras_problema": 238,
-      "total_veiculos": 655,
+      "cameras_problema": 251,
+      "total_veiculos": 654,
       "metropole": false
     },
     {
       "operadora_id": 680,
       "unidade": "NORTE BUSS A1",
       "regiao": "Norte",
-      "veiculos_problema": 97,
-      "veiculos_erro_sd": 32,
-      "camera_100_offline": 84,
-      "camera_erro_sd": 34,
-      "camera_21_problema": 62,
+      "veiculos_problema": 103,
+      "veiculos_erro_sd": 33,
+      "camera_100_offline": 92,
+      "camera_erro_sd": 35,
+      "camera_21_problema": 67,
       "camera_retirada": 0,
-      "cameras_problema": 119,
-      "total_veiculos": 636,
+      "cameras_problema": 128,
+      "total_veiculos": 635,
       "metropole": false
     },
     {
       "operadora_id": 705,
       "unidade": "METRÓPOLE - IMPERADOR",
       "regiao": "Leste",
-      "veiculos_problema": 91,
-      "veiculos_erro_sd": 38,
-      "camera_100_offline": 176,
-      "camera_erro_sd": 42,
-      "camera_21_problema": 39,
+      "veiculos_problema": 90,
+      "veiculos_erro_sd": 39,
+      "camera_100_offline": 169,
+      "camera_erro_sd": 44,
+      "camera_21_problema": 36,
       "camera_retirada": 0,
-      "cameras_problema": 218,
-      "total_veiculos": 242,
+      "cameras_problema": 213,
+      "total_veiculos": 243,
       "metropole": true
     },
     {
       "operadora_id": 693,
       "unidade": "NORTE BUSS A2",
       "regiao": "Norte",
-      "veiculos_problema": 83,
-      "veiculos_erro_sd": 23,
-      "camera_100_offline": 74,
-      "camera_erro_sd": 23,
-      "camera_21_problema": 64,
+      "veiculos_problema": 84,
+      "veiculos_erro_sd": 28,
+      "camera_100_offline": 65,
+      "camera_erro_sd": 28,
+      "camera_21_problema": 65,
       "camera_retirada": 0,
-      "cameras_problema": 97,
+      "cameras_problema": 93,
       "total_veiculos": 336,
       "metropole": false
     },
@@ -133506,28 +133422,28 @@
       "operadora_id": 678,
       "unidade": "METRÓPOLE PAULISTA - DEPINEDO",
       "regiao": "Sul",
-      "veiculos_problema": 74,
+      "veiculos_problema": 72,
       "veiculos_erro_sd": 41,
-      "camera_100_offline": 78,
-      "camera_erro_sd": 75,
-      "camera_21_problema": 23,
+      "camera_100_offline": 77,
+      "camera_erro_sd": 73,
+      "camera_21_problema": 19,
       "camera_retirada": 7,
-      "cameras_problema": 153,
-      "total_veiculos": 219,
+      "cameras_problema": 150,
+      "total_veiculos": 217,
       "metropole": true
     },
     {
       "operadora_id": 695,
       "unidade": "GATO PRETO",
       "regiao": "Oeste",
-      "veiculos_problema": 69,
-      "veiculos_erro_sd": 25,
-      "camera_100_offline": 79,
-      "camera_erro_sd": 26,
+      "veiculos_problema": 71,
+      "veiculos_erro_sd": 28,
+      "camera_100_offline": 81,
+      "camera_erro_sd": 31,
       "camera_21_problema": 41,
       "camera_retirada": 0,
-      "cameras_problema": 105,
-      "total_veiculos": 254,
+      "cameras_problema": 112,
+      "total_veiculos": 255,
       "metropole": false
     },
     {
@@ -133535,40 +133451,40 @@
       "unidade": "METRÓPOLE - IGUATEMI",
       "regiao": "Leste",
       "veiculos_problema": 57,
-      "veiculos_erro_sd": 24,
-      "camera_100_offline": 92,
-      "camera_erro_sd": 30,
-      "camera_21_problema": 34,
+      "veiculos_erro_sd": 27,
+      "camera_100_offline": 80,
+      "camera_erro_sd": 38,
+      "camera_21_problema": 36,
       "camera_retirada": 0,
-      "cameras_problema": 122,
-      "total_veiculos": 178,
+      "cameras_problema": 118,
+      "total_veiculos": 174,
       "metropole": true
     },
     {
       "operadora_id": 706,
       "unidade": "METRÓPOLE - ITAIM",
       "regiao": "Leste",
-      "veiculos_problema": 46,
-      "veiculos_erro_sd": 27,
-      "camera_100_offline": 25,
-      "camera_erro_sd": 28,
-      "camera_21_problema": 15,
+      "veiculos_problema": 48,
+      "veiculos_erro_sd": 30,
+      "camera_100_offline": 26,
+      "camera_erro_sd": 31,
+      "camera_21_problema": 16,
       "camera_retirada": 0,
-      "cameras_problema": 53,
-      "total_veiculos": 300,
+      "cameras_problema": 57,
+      "total_veiculos": 302,
       "metropole": true
     },
     {
       "operadora_id": 697,
       "unidade": "Alfa Rodobus SPE",
       "regiao": "Oeste",
-      "veiculos_problema": 36,
+      "veiculos_problema": 37,
       "veiculos_erro_sd": 15,
-      "camera_100_offline": 25,
+      "camera_100_offline": 26,
       "camera_erro_sd": 18,
-      "camera_21_problema": 33,
+      "camera_21_problema": 34,
       "camera_retirada": 0,
-      "cameras_problema": 43,
+      "cameras_problema": 44,
       "total_veiculos": 171,
       "metropole": false
     },
@@ -133583,7 +133499,7 @@
       "camera_21_problema": 21,
       "camera_retirada": 0,
       "cameras_problema": 39,
-      "total_veiculos": 180,
+      "total_veiculos": 176,
       "metropole": false
     },
     {
@@ -133592,54 +133508,54 @@
       "regiao": "Leste",
       "veiculos_problema": 26,
       "veiculos_erro_sd": 12,
-      "camera_100_offline": 31,
+      "camera_100_offline": 29,
       "camera_erro_sd": 12,
-      "camera_21_problema": 10,
+      "camera_21_problema": 9,
       "camera_retirada": 1,
-      "cameras_problema": 43,
-      "total_veiculos": 189,
-      "metropole": true
-    },
-    {
-      "operadora_id": 702,
-      "unidade": "METRÓPOLE - AE CARVALHO",
-      "regiao": "Leste",
-      "veiculos_problema": 24,
-      "veiculos_erro_sd": 10,
-      "camera_100_offline": 21,
-      "camera_erro_sd": 10,
-      "camera_21_problema": 13,
-      "camera_retirada": 0,
-      "cameras_problema": 31,
-      "total_veiculos": 238,
+      "cameras_problema": 41,
+      "total_veiculos": 188,
       "metropole": true
     },
     {
       "operadora_id": 698,
       "unidade": "GATO PRETO A1",
       "regiao": "Oeste",
-      "veiculos_problema": 17,
-      "veiculos_erro_sd": 12,
-      "camera_100_offline": 12,
-      "camera_erro_sd": 14,
-      "camera_21_problema": 7,
+      "veiculos_problema": 25,
+      "veiculos_erro_sd": 15,
+      "camera_100_offline": 23,
+      "camera_erro_sd": 17,
+      "camera_21_problema": 10,
       "camera_retirada": 0,
-      "cameras_problema": 26,
-      "total_veiculos": 93,
+      "cameras_problema": 40,
+      "total_veiculos": 95,
       "metropole": false
+    },
+    {
+      "operadora_id": 702,
+      "unidade": "METRÓPOLE - AE CARVALHO",
+      "regiao": "Leste",
+      "veiculos_problema": 23,
+      "veiculos_erro_sd": 12,
+      "camera_100_offline": 17,
+      "camera_erro_sd": 12,
+      "camera_21_problema": 14,
+      "camera_retirada": 0,
+      "cameras_problema": 29,
+      "total_veiculos": 238,
+      "metropole": true
     },
     {
       "operadora_id": 703,
       "unidade": "METRÓPOLE - EXPANDIR",
       "regiao": "Leste",
-      "veiculos_problema": 12,
-      "veiculos_erro_sd": 8,
-      "camera_100_offline": 6,
-      "camera_erro_sd": 13,
-      "camera_21_problema": 6,
+      "veiculos_problema": 11,
+      "veiculos_erro_sd": 6,
+      "camera_100_offline": 9,
+      "camera_erro_sd": 10,
+      "camera_21_problema": 7,
       "camera_retirada": 0,
       "cameras_problema": 20,
-      "total_veiculos": 60,
+      "total_veiculos": 61,
       "metropole": true
     },
     {
@@ -133676,28 +133592,28 @@
       "operadora_id": 705,
       "unidade": "METRÓPOLE - IMPERADOR",
       "regiao": "Leste",
-      "veiculos_problema": 91,
-      "veiculos_erro_sd": 38,
-      "camera_100_offline": 176,
-      "camera_erro_sd": 42,
-      "camera_21_problema": 39,
+      "veiculos_problema": 90,
+      "veiculos_erro_sd": 39,
+      "camera_100_offline": 169,
+      "camera_erro_sd": 44,
+      "camera_21_problema": 36,
       "camera_retirada": 0,
-      "cameras_problema": 218,
-      "total_veiculos": 242,
+      "cameras_problema": 213,
+      "total_veiculos": 243,
       "metropole": true
     },
     {
       "operadora_id": 678,
       "unidade": "METRÓPOLE PAULISTA - DEPINEDO",
       "regiao": "Sul",
-      "veiculos_problema": 74,
+      "veiculos_problema": 72,
       "veiculos_erro_sd": 41,
-      "camera_100_offline": 78,
-      "camera_erro_sd": 75,
-      "camera_21_problema": 23,
+      "camera_100_offline": 77,
+      "camera_erro_sd": 73,
+      "camera_21_problema": 19,
       "camera_retirada": 7,
-      "cameras_problema": 153,
-      "total_veiculos": 219,
+      "cameras_problema": 150,
+      "total_veiculos": 217,
       "metropole": true
     },
     {
@@ -133705,27 +133621,27 @@
       "unidade": "METRÓPOLE - IGUATEMI",
       "regiao": "Leste",
       "veiculos_problema": 57,
-      "veiculos_erro_sd": 24,
-      "camera_100_offline": 92,
-      "camera_erro_sd": 30,
-      "camera_21_problema": 34,
+      "veiculos_erro_sd": 27,
+      "camera_100_offline": 80,
+      "camera_erro_sd": 38,
+      "camera_21_problema": 36,
       "camera_retirada": 0,
-      "cameras_problema": 122,
-      "total_veiculos": 178,
+      "cameras_problema": 118,
+      "total_veiculos": 174,
       "metropole": true
     },
     {
       "operadora_id": 706,
       "unidade": "METRÓPOLE - ITAIM",
       "regiao": "Leste",
-      "veiculos_problema": 46,
-      "veiculos_erro_sd": 27,
-      "camera_100_offline": 25,
-      "camera_erro_sd": 28,
-      "camera_21_problema": 15,
+      "veiculos_problema": 48,
+      "veiculos_erro_sd": 30,
+      "camera_100_offline": 26,
+      "camera_erro_sd": 31,
+      "camera_21_problema": 16,
       "camera_retirada": 0,
-      "cameras_problema": 53,
-      "total_veiculos": 300,
+      "cameras_problema": 57,
+      "total_veiculos": 302,
       "metropole": true
     },
     {
@@ -133734,25 +133650,25 @@
       "regiao": "Leste",
       "veiculos_problema": 26,
       "veiculos_erro_sd": 12,
-      "camera_100_offline": 31,
+      "camera_100_offline": 29,
       "camera_erro_sd": 12,
-      "camera_21_problema": 10,
+      "camera_21_problema": 9,
       "camera_retirada": 1,
-      "cameras_problema": 43,
-      "total_veiculos": 189,
+      "cameras_problema": 41,
+      "total_veiculos": 188,
       "metropole": true
     },
     {
       "operadora_id": 702,
       "unidade": "METRÓPOLE - AE CARVALHO",
       "regiao": "Leste",
-      "veiculos_problema": 24,
-      "veiculos_erro_sd": 10,
-      "camera_100_offline": 21,
-      "camera_erro_sd": 10,
-      "camera_21_problema": 13,
+      "veiculos_problema": 23,
+      "veiculos_erro_sd": 12,
+      "camera_100_offline": 17,
+      "camera_erro_sd": 12,
+      "camera_21_problema": 14,
       "camera_retirada": 0,
-      "cameras_problema": 31,
+      "cameras_problema": 29,
       "total_veiculos": 238,
       "metropole": true
     },
@@ -133760,14 +133676,14 @@
       "operadora_id": 703,
       "unidade": "METRÓPOLE - EXPANDIR",
       "regiao": "Leste",
-      "veiculos_problema": 12,
-      "veiculos_erro_sd": 8,
-      "camera_100_offline": 6,
-      "camera_erro_sd": 13,
-      "camera_21_problema": 6,
+      "veiculos_problema": 11,
+      "veiculos_erro_sd": 6,
+      "camera_100_offline": 9,
+      "camera_erro_sd": 10,
+      "camera_21_problema": 7,
       "camera_retirada": 0,
       "cameras_problema": 20,
-      "total_veiculos": 60,
+      "total_veiculos": 61,
       "metropole": true
     }
   ]
