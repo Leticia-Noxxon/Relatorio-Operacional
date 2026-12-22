@@ -1,13 +1,13 @@
 {
   "period": {
     "start": "2026-09-05",
-    "end": "2026-12-21",
-    "label": "05/09 a 21/12/2026"
+    "end": "2026-12-22",
+    "label": "05/09 a 22/12/2026"
   },
   "kpis": {
-    "maintenances": 2195,
-    "reincidences": 633,
-    "prefixes": 1562,
+    "maintenances": 2203,
+    "reincidences": 637,
+    "prefixes": 1566,
     "garages": 15,
     "cameras_removed": 32
   },
@@ -62,7 +62,7 @@
     ],
     [
       "Switch apresentando falha",
-      525
+      526
     ],
     [
       "Câmera inoperante / sem imagem",
@@ -120,7 +120,7 @@
     ],
     [
       "Substituição do switch",
-      487
+      488
     ],
     [
       "Reinicialização da câmera (Reset)",
@@ -380,9 +380,9 @@
     },
     {
       "name": "Santa Brigida",
-      "maints": 237,
-      "reinc": 55,
-      "prefixes": 182,
+      "maints": 241,
+      "reinc": 56,
+      "prefixes": 185,
       "top_problems": [
         [
           "Sem gravação de imagens",
@@ -478,9 +478,9 @@
     },
     {
       "name": "Via Sudeste Cursino",
-      "maints": 109,
-      "reinc": 18,
-      "prefixes": 91,
+      "maints": 113,
+      "reinc": 21,
+      "prefixes": 92,
       "top_problems": [
         [
           "Sem gravação de imagens",
@@ -488,7 +488,7 @@
         ],
         [
           "Switch apresentando falha",
-          14
+          15
         ],
         [
           "RJ45 crimpado incorretamente",
@@ -525,11 +525,11 @@
           18
         ],
         [
-          "Substituição da câmera defeituosa",
-          15
+          "Substituição do switch",
+          16
         ],
         [
-          "Substituição do switch",
+          "Substituição da câmera defeituosa",
           15
         ],
         [
@@ -62342,6 +62342,250 @@
         "Câmera",
         "Câmera",
         "Câmera"
+      ]
+    },
+    {
+      "id": "6737285206227056206",
+      "date": "2026-12-22",
+      "garagem": "Santa Brigida",
+      "prefixo": "10406",
+      "problems": [
+        "Câmera mal reposicionada"
+      ],
+      "actions": [
+        "Reposicionamento adequado da câmera"
+      ],
+      "problem_buckets": [
+        "Câmera"
+      ],
+      "action_buckets": [
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6737303766224043060",
+      "date": "2026-12-22",
+      "garagem": "Santa Brigida",
+      "prefixo": "10655",
+      "problems": [
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Inserção ou substituição do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6737224796229486378",
+      "date": "2026-12-22",
+      "garagem": "Santa Brigida",
+      "prefixo": "11033",
+      "problems": [
+        "Câmera inoperante / sem imagem",
+        "Câmera travada",
+        "Sem gravação de imagens",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Crimpagem correta do conector RJ45",
+        "Formatação do cartão de memória",
+        "Inserção ou substituição do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Câmera",
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6737266886227441610",
+      "date": "2026-12-22",
+      "garagem": "Santa Brigida",
+      "prefixo": "11469",
+      "problems": [
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6737229643355233686",
+      "date": "2026-12-22",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "51028",
+      "problems": [],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória"
+      ]
+    },
+    {
+      "id": "6737319213358133401",
+      "date": "2026-12-22",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "51094",
+      "problems": [
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado",
+        "Switch apresentando falha",
+        "Sem gravação de imagens",
+        "Falha na conexão dos cabos"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Reparo do cabeamento",
+        "Crimpagem correta do conector RJ45",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Substituição do switch",
+        "Correção na conexão dos cabos",
+        "Reparo do cabeamento",
+        "Crimpagem correta do conector RJ45",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Switch",
+        "Cartão de Memória",
+        "Switch",
+        "Cartão de Memória",
+        "Cabeamento",
+        "Switch",
+        "Cartão de Memória",
+        "Cabeamento"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Switch",
+        "Câmera",
+        "Cartão de Memória",
+        "Switch",
+        "Cabeamento",
+        "Cabeamento",
+        "Câmera",
+        "Cartão de Memória",
+        "Switch",
+        "Cabeamento",
+        "Cabeamento",
+        "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6737206183355666166",
+      "date": "2026-12-22",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "51211",
+      "problems": [
+        "Sem gravação de imagens",
+        "Sem gravação de imagens",
+        "Cabeamento rompido/danificado",
+        "Falha na conexão dos cabos"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Correção na conexão dos cabos",
+        "Reparo do cabeamento",
+        "Ajuste da configuração padrão da câmera"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento",
+        "Câmera"
+      ]
+    },
+    {
+      "id": "6737270433352959172",
+      "date": "2026-12-22",
+      "garagem": "Via Sudeste Cursino",
+      "prefixo": "52801",
+      "problems": [
+        "Sem gravação de imagens",
+        "Falha na conexão dos cabos",
+        "Sem gravação de imagens"
+      ],
+      "actions": [
+        "Formatação do cartão de memória",
+        "Correção na conexão dos cabos",
+        "Crimpagem correta do conector RJ45",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Formatação do cartão de memória",
+        "Ajuste da configuração padrão da câmera",
+        "Formatação do cartão de memória"
+      ],
+      "problem_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cartão de Memória"
+      ],
+      "action_buckets": [
+        "Cartão de Memória",
+        "Cabeamento",
+        "Cabeamento",
+        "Câmera",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Cartão de Memória",
+        "Câmera",
+        "Cartão de Memória"
       ]
     }
   ]
