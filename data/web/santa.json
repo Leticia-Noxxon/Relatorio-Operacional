@@ -1,8 +1,8 @@
 {
   "period": {
     "start": "2026-09-28",
-    "end": "2026-12-25",
-    "label": "28/09/2026 a 25/12/2026"
+    "end": "2026-12-26",
+    "label": "28/09/2026 a 26/12/2026"
   },
   "prefixes": [
     "11013",
@@ -19,73 +19,73 @@
   "stats": {
     "11013": {
       "ok": 86,
-      "bad": 3,
-      "total": 89,
-      "pct_ok": 96.6,
-      "pct_bad": 3.4
+      "bad": 4,
+      "total": 90,
+      "pct_ok": 95.6,
+      "pct_bad": 4.4
     },
     "11040": {
-      "ok": 80,
+      "ok": 81,
       "bad": 9,
-      "total": 89,
-      "pct_ok": 89.9,
-      "pct_bad": 10.1
+      "total": 90,
+      "pct_ok": 90.0,
+      "pct_bad": 10.0
     },
     "11048": {
-      "ok": 31,
+      "ok": 32,
       "bad": 58,
-      "total": 89,
-      "pct_ok": 34.8,
-      "pct_bad": 65.2
+      "total": 90,
+      "pct_ok": 35.6,
+      "pct_bad": 64.4
     },
     "11799": {
-      "ok": 73,
+      "ok": 74,
       "bad": 16,
-      "total": 89,
-      "pct_ok": 82.0,
-      "pct_bad": 18.0
+      "total": 90,
+      "pct_ok": 82.2,
+      "pct_bad": 17.8
     },
     "11899": {
-      "ok": 86,
+      "ok": 87,
       "bad": 3,
-      "total": 89,
-      "pct_ok": 96.6,
-      "pct_bad": 3.4
+      "total": 90,
+      "pct_ok": 96.7,
+      "pct_bad": 3.3
     },
     "11044": {
       "ok": 39,
-      "bad": 40,
-      "total": 79,
-      "pct_ok": 49.4,
-      "pct_bad": 50.6
+      "bad": 41,
+      "total": 80,
+      "pct_ok": 48.8,
+      "pct_bad": 51.2
     },
     "11082": {
-      "ok": 67,
+      "ok": 68,
       "bad": 12,
-      "total": 79,
-      "pct_ok": 84.8,
-      "pct_bad": 15.2
+      "total": 80,
+      "pct_ok": 85.0,
+      "pct_bad": 15.0
     },
     "11827": {
-      "ok": 64,
+      "ok": 65,
       "bad": 15,
-      "total": 79,
-      "pct_ok": 81.0,
-      "pct_bad": 19.0
+      "total": 80,
+      "pct_ok": 81.2,
+      "pct_bad": 18.8
     },
     "11661": {
-      "ok": 78,
+      "ok": 79,
       "bad": 0,
-      "total": 78,
+      "total": 79,
       "pct_ok": 100.0,
       "pct_bad": 0.0
     },
     "11961": {
-      "ok": 76,
+      "ok": 77,
       "bad": 2,
-      "total": 78,
-      "pct_ok": 97.4,
-      "pct_bad": 2.6
+      "total": 79,
+      "pct_ok": 97.5,
+      "pct_bad": 2.5
     }
   },
   "months": [
@@ -1159,11 +1159,11 @@
       "month": 12,
       "name": "Dezembro",
       "start": "2026-12-01",
-      "end": "2026-12-25",
-      "label": "Dezembro (01/12 a 25/12)",
-      "ok": 228,
-      "bad": 22,
-      "availability": 91.2,
+      "end": "2026-12-26",
+      "label": "Dezembro (01/12 a 26/12)",
+      "ok": 236,
+      "bad": 24,
+      "availability": 90.8,
       "days": [
         "01/12",
         "02/12",
@@ -1189,7 +1189,8 @@
         "22/12",
         "23/12",
         "24/12",
-        "25/12"
+        "25/12",
+        "26/12"
       ],
       "grid": [
         {
@@ -1554,6 +1555,21 @@
         },
         {
           "day": "25/12",
+          "cells": [
+            "bad",
+            "ok",
+            "ok",
+            "ok",
+            "ok",
+            "bad",
+            "ok",
+            "ok",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "day": "26/12",
           "cells": [
             "bad",
             "ok",
