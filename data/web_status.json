@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "updated_at": "2026-12-31T14:03:20.971822-03:00",
-  "updated_at_label": "31/12/2026 14:03",
+  "updated_at": "2027-01-01T14:10:08.664036-03:00",
+  "updated_at_label": "01/01/2027 14:10",
   "start": "2026-09-05",
-  "end": "2026-12-31",
+  "end": "2027-01-01",
   "running": false,
   "message": null
 }
